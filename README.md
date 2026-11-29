@@ -249,6 +249,8 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 1. ~~[Opcodes table for quick reference](http://ww38.xchg.info/corkami/opcodes_tables.pdf)~~
 1. ~~[APK-Downloader](http://codekiem.com/2012/02/24/apk-downloader/)~~ - seems dead now
 1. ~~[Dalvik opcodes](http://pallergabor.uw.hu/androidblog/dalvik_opcodes.html)~~
+1. [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Open-source autonomous on-device Android debloater and OEM telemetry shield using local TLS 1.3 Wireless ADB and Shizuku without PC or Root.
+1. [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) - Open-source serverless, RAM-only (`mlock()`) ephemeral P2P messenger for Android over the BitTorrent Mainline DHT (`BEP-44`) with a built-in custom Canvas RAM keyboard and accelerometer snatch-wipe.
 
 ### Vulnerable Applications for practice
 

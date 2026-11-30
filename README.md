@@ -284,6 +284,7 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 1. [android app security checklist](https://github.com/b-mueller/android_app_security_checklist)
 1. [Mobile App Pentest Cheat Sheet](https://github.com/tanprathan/MobileApp-Pentest-Cheatsheet)
 1. [Android Reverse Engineering 101 by Daniele Altomare (Web Archive link)](https://web.archive.org/web/20180721134044/http://www.fasteque.com:80/android-reverse-engineering-101-part-1/)
+1. [AppBreach Android security testing guides](https://appbreach.io/docs/en/) - Free, no-signup guides mapped to OWASP MASVS: exported components, deep links, PendingIntent, WebView, network security config, certificate pinning, content providers, split APKs and more, each separating what static review shows from what needs runtime evidence.
 1. ~~[Mobile Security Reading Room](https://mobile-security.zeef.com) - A reading room that contains well-categorized technical reading material about mobile penetration testing, mobile malware, mobile forensics, and all kinds of mobile security-related topics~~
 
 ## Exploits/Vulnerabilities/Bugs

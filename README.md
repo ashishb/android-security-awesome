@@ -100,6 +100,7 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 1. [Nogotofail](https://github.com/google/nogotofail)
 1. [Ostorlab](https://ostorlab.co) - Ostorlab free version scans apps in Android Play Store, iOS App Store, and Huawei AppGallery
 1. [FlutterGuard](https://github.com/anasfik/FlutterGuard) - Offline on-device scanner for released Flutter APKs: manifest policy, libraries, endpoints, exposed strings and dependency clues, with local reports.
+1. [CISA KEV and NVD CVE Vulnerability MCP](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp) - Free zero-key MCP server for checking CISA Known Exploited Vulnerabilities and NIST NVD CVE records.
 1. ~~[Devknox](https://devknox.io/) - IDE plugin to build secure Android apps. Not maintained anymore.~~
 
 ### Dynamic Analysis Tools

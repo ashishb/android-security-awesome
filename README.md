@@ -193,6 +193,7 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 1. [odex-patcher](https://github.com/giacomoferretti/odex-patcher) - Run arbitrary code by patching OAT files
 1. [PhoneSploit-Pro](https://github.com/AzeemIdrisi/PhoneSploit-Pro) - An all-in-one hacking tool to remotely exploit Android devices using ADB and Metasploit Framework to get a Meterpreter session.
 1. [APKLab](https://github.com/APKLab/APKLab) - plugin for VS Code to analyze APKs
+1. [Deoptfuscator](https://github.com/Gyoonus/deoptfuscator) - Removes counter-based opaque predicates from Android apps, proving each removal safe; a Redex pass, a CLI and an MCP server for agents.
 1. ~~[IntentSniffer](https://www.nccgroup.com/us/our-research/intent-sniffer/)~~
 1. ~~[Procyon](https://bitbucket.org/mstrobel/procyon/wiki/Java%20Decompiler) - Java decompiler~~
 1. ~~[Smali viewer](http://blog.avlyun.com/wp-content/uploads/2014/04/SmaliViewer.zip)~~

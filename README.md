@@ -92,7 +92,8 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 1. ~~[Several tools from PSU](http://siis.cse.psu.edu/tools.html)~~
 1. ~~[SPARTA](https://www.cs.washington.edu/sparta) - verifies (proves) that an app satisfies an information-flow security policy; built on the [Checker Framework](https://types.cs.washington.edu/checker-framework/)~~
 1. [REA](https://github.com/morluto/rea) - Local CLI and MCP server for inspecting APK manifests, decompiled methods, and references with headless JADX.
-
+1. [DexSect](https://github.com/moAbdulqader/dexsect) - Open-source, cross-platform Android APK/XAPK unpacking, catalog-driven static reverse-engineering, and binary inspection toolkit with zero mandatory Python dependencies.
+2. 
 ### App Vulnerability Scanners
 
 1. [QARK](https://github.com/linkedin/qark/) - QARK by LinkedIn is for app developers to scan apps for security issues

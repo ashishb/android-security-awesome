@@ -226,6 +226,7 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 1. [PlaystoreDownloader](https://github.com/ClaudiuGeorgiu/PlaystoreDownloader) - PlaystoreDownloader is a tool for downloading Android applications directly from the Google Play Store. After an initial (one-time) configuration, applications can be downloaded by specifying their package name.
 1. [APK Downloader](https://apkcombo.com/apk-downloader/) Online Service to download APK from the Play Store for a specific Android Device Configuration
 1. ~~[Apkpure](https://apkpure.com/) - Online apk downloader. Also, it provides its own app for downloading.~~
+1. [APKd](https://github.com/ryptozee/apkd) - Download free apps (APK or split APKs) directly from Google Play without a Google account, verify each APK against Play's SHA-256, and save a provenance manifest including the signing certificate. CLI and self-hostable HTTP API.
 
 ### Misc Tools
 

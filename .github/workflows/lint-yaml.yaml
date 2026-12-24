@@ -60,4 +60,4 @@ jobs:
                 level: warning
 
       - name: Lint GitHub Actions
-        uses: reviewdog/action-actionlint@21b0d2b49e827194ccb5d015624c00b5a84c093b  # v1.85.0
+        uses: reviewdog/action-actionlint@baca625080939c679f32b67cc19d618524b0adc2  # v1.85.2
